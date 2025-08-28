@@ -5,13 +5,13 @@ background: rgb(177, 139, 145);
 color:rgb(243, 215, 215);
 }
 header{
-    font-family: cursive  ;
+    font-family: Arial, Helvetica, sans-serif ;
     font-size: 50px;
     margin-top: 100px;
     text-align: center;
 }
 section h4{
-    font-family: cursive;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 40px;
     margin-top: 150px;
     margin-bottom: 100px ;
